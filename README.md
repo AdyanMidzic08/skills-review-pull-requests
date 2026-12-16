@@ -1,4 +1,4 @@
-# Review Pull Requests
+# Review Pull Requests - School excersice
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
